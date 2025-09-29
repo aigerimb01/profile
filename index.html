@@ -1,0 +1,2497 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Air Astana - Корпоративный портал для сотрудников</title>
+    <meta name="description" content="Корпоративный портал Air Astana для сотрудников - подача заявок, бронирование переговорных, новости компании, система достижений">
+    <meta name="keywords" content="Air Astana, корпоративный портал, HR, заявки, бронирование, новости">
+    <meta name="author" content="Air Astana">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Air Astana - Корпоративный портал">
+    <meta property="og:description" content="Корпоративный портал для сотрудников Air Astana">
+    <meta property="og:image" content="images/unnamed.png">
+    <meta property="og:url" content="https://portal.airastana.com">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Air Astana Portal">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Air Astana - Корпоративный портал">
+    <meta name="twitter:description" content="Корпоративный портал для сотрудников Air Astana">
+    <meta name="twitter:image" content="images/unnamed.png">
+    
+    <!-- Theme and App Meta Tags -->
+    <meta name="theme-color" content="#012A48">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Air Astana Portal">
+    
+    <!-- Security Headers -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; script-src 'self' 'unsafe-inline'; img-src 'self' data: https: blob:; connect-src 'self';">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta http-equiv="X-XSS-Protection" content="1; mode=block">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/unnamed.png">
+    <link rel="apple-touch-icon" href="images/unnamed.png">
+    
+    <!-- Resource Preloading -->
+    <link rel="dns-prefetch" href="//cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="//fonts.googleapis.com">
+    <link rel="dns-prefetch" href="//fonts.gstatic.com">
+    <link rel="preload" href="styles/main.css?v=4" as="style">
+    
+    <!-- Font Awesome для иконок (загружаем первым) -->
+    <link rel="stylesheet" 
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+          integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+          crossorigin="anonymous"
+          referrerpolicy="no-referrer">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles/main.css?v=4">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" 
+          rel="stylesheet"
+          crossorigin="anonymous">
+</head>
+<body>
+    <!-- Боковая навигация -->
+    <nav class="sidebar" role="navigation" aria-label="Основная навигация">
+        <div class="sidebar-header">
+            <div class="logo">
+                <img src="https://logos-world.net/wp-content/uploads/2023/01/Air-Astana-Logo.png" alt="Air Astana" class="logo-img">
+                <span class="logo-text">Air Astana</span>
+            </div>
+        </div>
+        
+        <ul class="nav-menu">
+            <li class="nav-item active">
+                <a href="#dashboard" class="nav-link" data-page="dashboard">
+                    <i class="fas fa-home"></i>
+                    <span>Главная</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="#news" class="nav-link" data-page="news">
+                    <i class="fas fa-newspaper"></i>
+                    <span>Новости</span>
+                </a>
+            </li>
+            <li class="nav-item former-employee-only" style="display: none;">
+                <a href="#discount-tickets" class="nav-link" data-page="discount-tickets">
+                    <i class="fas fa-ticket-alt"></i>
+                    <span>Льготные билеты</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="#ai-assistant" class="nav-link ai-assistant-btn" id="ai-assistant-btn">
+                    <i class="fas fa-robot"></i>
+                    <span>Ассистент</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="#learning" class="nav-link" data-page="learning">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Обучение</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="#communities" class="nav-link" data-page="communities">
+                    <i class="fas fa-users"></i>
+                    <span>Сообщества</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Основной контент -->
+    <main class="main-content" role="main" aria-labelledby="page-title">
+        <!-- Заголовок страницы -->
+        <header class="page-header">
+            <div class="header-content">
+                <div class="header-left">
+                    <div class="company-logo">
+                        <img src="images/unnamed.png" alt="Air Astana" class="logo-image">
+                    </div>
+                    <h1 id="page-title" class="page-title employee-only">Добро пожаловать, Улан!</h1>
+                    <h1 id="page-title-guest" class="page-title guest-only" style="display: none;">Портал Air Astana</h1>
+                </div>
+                <div class="header-actions">
+                    <div class="notification-wrapper employee-only">
+                        <button class="notification-btn">
+                            <i class="fas fa-bell"></i>
+                            <span class="notification-badge">9</span>
+                        </button>
+                        <div class="notification-dropdown" id="notification-dropdown">
+                            <div class="notification-header">
+                                <h4>Уведомления</h4>
+                            </div>
+                            <div class="notification-list">
+                                <div class="notification-item approved clickable" data-request-id="003">
+                                    <div class="notification-icon">✅</div>
+                                    <div class="notification-content">
+                                        <div class="notification-title">Заявка #003 одобрена</div>
+                                        <div class="notification-text">Ваша заявка на фитнес была одобрена</div>
+                                        <div class="notification-time">2 часа назад</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="notification-item task">
+                                    <div class="notification-icon">📋</div>
+                                    <div class="notification-content">
+                                        <div class="notification-title">Новая задача</div>
+                                        <div class="notification-text">Обновите анализ бизнес-процессов</div>
+                                        <div class="notification-time">4 часа назад</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="notification-item rejected clickable" data-request-id="004">
+                                    <div class="notification-icon">❌</div>
+                                    <div class="notification-content">
+                                        <div class="notification-title">Заявка #004 отклонена</div>
+                                        <div class="notification-text">Заявка на аванс отклонена</div>
+                                        <div class="notification-time">1 день назад</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="notification-item approved clickable" data-request-id="002">
+                                    <div class="notification-icon">✅</div>
+                                    <div class="notification-content">
+                                        <div class="notification-title">Заявка #002 одобрена</div>
+                                        <div class="notification-text">Запрос на удаленную работу подтвержден</div>
+                                        <div class="notification-time">2 дня назад</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="notification-item task">
+                                    <div class="notification-icon">📢</div>
+                                    <div class="notification-content">
+                                        <div class="notification-title">Новое объявление</div>
+                                        <div class="notification-text">Корпоративный тренинг по безопасности 15 августа</div>
+                                        <div class="notification-time">3 дня назад</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="notification-item approved">
+                                    <div class="notification-icon">💰</div>
+                                    <div class="notification-content">
+                                        <div class="notification-title">Начисление премии</div>
+                                        <div class="notification-text">Квартальная премия зачислена на счет</div>
+                                        <div class="notification-time">5 дней назад</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="notification-item task">
+                                    <div class="notification-icon">📅</div>
+                                    <div class="notification-content">
+                                        <div class="notification-title">Напоминание</div>
+                                        <div class="notification-text">Завтра совещание в 14:00 в конференц-зале</div>
+                                        <div class="notification-time">1 неделя назад</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="notification-item approved">
+                                    <div class="notification-icon">🎯</div>
+                                    <div class="notification-content">
+                                        <div class="notification-title">Достижение разблокировано</div>
+                                        <div class="notification-text">Получен бейдж "10 заявок" за активность</div>
+                                        <div class="notification-time">1 неделя назад</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="notification-item task">
+                                    <div class="notification-icon">📊</div>
+                                    <div class="notification-content">
+                                        <div class="notification-title">Отчет готов</div>
+                                        <div class="notification-text">Месячный отчет по KPI доступен для просмотра</div>
+                                        <div class="notification-time">2 недели назад</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Переключатель роли -->
+                    <div class="role-switcher">
+                        <select id="role-selector" class="role-select">
+                            <option value="employee">Сотрудник</option>
+                            <option value="manager">Руководитель</option>
+                            <option value="former-employee">Бывший сотрудник</option>
+                            <option value="guest">Гость</option>
+                        </select>
+                    </div>
+                    
+                    <!-- Переключатель языка -->
+                    <div class="language-switcher">
+                        <select id="language-selector" class="language-select">
+                            <option value="ru">RU</option>
+                            <option value="en">EN</option>
+                            <option value="kz">KZ</option>
+                        </select>
+                    </div>
+                    
+                    
+                    <div class="user-avatar-wrapper">
+                        <button class="user-avatar-btn">
+                            <img src="images/6342530545_45ec8696c8_z.jpg" alt="Профиль" class="user-avatar">
+                        </button>
+                        <div class="user-dropdown" id="user-dropdown">
+                            <div class="user-dropdown-item" data-action="profile">
+                                <i class="fas fa-user"></i>
+                                <span>Профиль</span>
+                            </div>
+                            <div class="user-dropdown-item" data-action="logout">
+                                <i class="fas fa-sign-out-alt"></i>
+                                <span>Выход</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Дашборд контент -->
+        <div id="dashboard" class="page-content active">
+            <div class="dashboard-grid">
+                <!-- Виджет баннеров новостей -->
+                <div class="widget-card news-banners-widget">
+                    <div class="widget-content">
+                        <div class="news-banners-container">
+                            <div class="news-banners-carousel">
+                                <div class="news-banner active" data-banner="1" data-news-id="1" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)), url('images/Air_Astana_Airbus_A320_Petrov.jpg'); background-size: cover; background-position: center;">
+                                    <div class="banner-content">
+                                        <h4 class="banner-title">Запуск новых рейсов в Дубай и Стамбул</h4>
+                                        <p class="banner-excerpt">Расширение маршрутной сети Air Astana включает ежедневные рейсы в Дубай и 5 рейсов в неделю в Стамбул на современных Boeing 767-300ER</p>
+                                        <div class="banner-date">29 июля 2025</div>
+                                    </div>
+                                    <div class="banner-image">
+                                        <i class="fas fa-plane-departure banner-icon"></i>
+                                    </div>
+                                </div>
+                                
+                                <div class="news-banner" data-banner="2" data-news-id="2" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)), url('images/hr.jpg'); background-size: cover; background-position: center;">
+                                    <div class="banner-content">
+                                        <h4 class="banner-title">Поступление новых Airbus A321XLR</h4>
+                                        <p class="banner-excerpt">Получены первые самолеты нового поколения с увеличенной дальностью полета до 8700 км и сниженным на 20% расходом топлива</p>
+                                        <div class="banner-date">27 июля 2025</div>
+                                    </div>
+                                    <div class="banner-image">
+                                        <i class="fas fa-plane banner-icon"></i>
+                                    </div>
+                                </div>
+                                
+                                <div class="news-banner" data-banner="3" data-news-id="3" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)), url('images/service.jpg'); background-size: cover; background-position: center;">
+                                    <div class="banner-content">
+                                        <h4 class="banner-title">Новый VIP-зал в Нур-Султане</h4>
+                                        <p class="banner-excerpt">Открытие современного бизнес-зала площадью 1200 м² с рестораном, SPA-зоной и бизнес-центром</p>
+                                        <div class="banner-date">23 июля 2025</div>
+                                    </div>
+                                    <div class="banner-image">
+                                        <i class="fas fa-star banner-icon"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="carousel-controls">
+                                <button class="carousel-btn prev-btn" data-action="previous">
+                                    <i class="fas fa-chevron-left"></i>
+                                </button>
+                                <button class="carousel-btn next-btn" data-action="next">
+                                    <i class="fas fa-chevron-right"></i>
+                                </button>
+                            </div>
+                            
+                            <div class="carousel-indicators">
+                                <!-- Индикаторы создаются динамически через JavaScript -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Виджет заявок -->
+                <div class="widget-card employee-only">
+                    <div class="widget-header clickable-header" data-page="requests">
+                        <h3>Мои заявки</h3>
+                        <i class="fas fa-clipboard-list widget-icon"></i>
+                    </div>
+                    <div class="widget-content">
+                        <div class="requests-categories">
+                            <div class="category-item clickable-category employee-only" data-page="requests">
+                                <div class="category-header">
+                                    <i class="fas fa-umbrella-beach category-icon"></i>
+                                    <span class="category-name">Отпуск</span>
+                                </div>
+                                <div class="category-stats">
+                                    <span class="stat-count" id="vacation-count">2</span>
+                                    <span class="stat-pending" id="vacation-pending">1 в обработке</span>
+                                </div>
+                            </div>
+                            
+                            <div class="category-item clickable-category employee-only" data-page="requests">
+                                <div class="category-header">
+                                    <i class="fas fa-dumbbell category-icon"></i>
+                                    <span class="category-name">Фитнес</span>
+                                </div>
+                                <div class="category-stats">
+                                    <span class="stat-count" id="fitness-count">1</span>
+                                    <span class="stat-approved" id="fitness-approved">1 одобрено</span>
+                                </div>
+                            </div>
+                            
+                            <div class="category-item clickable-category employee-only" data-page="requests">
+                                <div class="category-header">
+                                    <i class="fas fa-home category-icon"></i>
+                                    <span class="category-name">Удаленная работа</span>
+                                </div>
+                                <div class="category-stats">
+                                    <span class="stat-count" id="remote-count">3</span>
+                                    <span class="stat-pending" id="remote-pending">2 в обработке</span>
+                                </div>
+                            </div>
+                            
+                            <div class="category-item clickable-category employee-only" data-page="requests">
+                                <div class="category-header">
+                                    <i class="fas fa-money-bill-wave category-icon"></i>
+                                    <span class="category-name">Аванс</span>
+                                </div>
+                                <div class="category-stats">
+                                    <span class="stat-count" id="advance-count">4</span>
+                                    <span class="stat-approved" id="advance-approved">3 одобрено</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Справки - доступны бывшим сотрудникам -->
+                            <div class="category-item clickable-category former-employee-accessible" data-page="requests">
+                                <div class="category-header">
+                                    <i class="fas fa-file-contract category-icon"></i>
+                                    <span class="category-name">Справки</span>
+                                </div>
+                                <div class="category-stats">
+                                    <span class="stat-count" id="certificates-count">3</span>
+                                    <span class="stat-approved" id="certificates-approved">2 одобрено</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="total-requests">
+                            <span class="total-label">Всего заявок:</span>
+                            <span class="total-count" id="total-requests">10</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Виджет заявок сотрудников (только для руководителя) -->
+                <div class="widget-card manager-only" id="manager-widget">
+                    <div class="widget-header clickable-header" data-page="employee-requests">
+                        <h3>Заявки на утверждение</h3>
+                        <i class="fas fa-users-cog widget-icon"></i>
+                    </div>
+                    <div class="widget-content">
+                        <div class="requests-categories">
+                            <div class="category-item clickable-category" data-page="employee-requests">
+                                <div class="category-header">
+                                    <i class="fas fa-clock category-icon pending-color"></i>
+                                    <span class="category-name">На рассмотрении</span>
+                                </div>
+                                <div class="category-stats">
+                                    <span class="stat-count" id="pending-employee-requests">7</span>
+                                    <span class="stat-pending">требует решения</span>
+                                </div>
+                            </div>
+                            
+                            <div class="category-item clickable-category" data-page="employee-requests">
+                                <div class="category-header">
+                                    <i class="fas fa-check-circle category-icon approved-color"></i>
+                                    <span class="category-name">Одобрено сегодня</span>
+                                </div>
+                                <div class="category-stats">
+                                    <span class="stat-count" id="approved-today">3</span>
+                                    <span class="stat-approved">заявок</span>
+                                </div>
+                            </div>
+                            
+                            <div class="category-item clickable-category" data-page="employee-requests">
+                                <div class="category-header">
+                                    <i class="fas fa-exclamation-triangle category-icon urgent-color"></i>
+                                    <span class="category-name">Срочные</span>
+                                </div>
+                                <div class="category-stats">
+                                    <span class="stat-count" id="urgent-requests">2</span>
+                                    <span class="stat-urgent">высокий приоритет</span>
+                                </div>
+                            </div>
+                            
+                            <div class="category-item clickable-category" data-page="employee-requests">
+                                <div class="category-header">
+                                    <i class="fas fa-chart-line category-icon"></i>
+                                    <span class="category-name">За неделю</span>
+                                </div>
+                                <div class="category-stats">
+                                    <span class="stat-count" id="week-requests">24</span>
+                                    <span class="stat-info">всего обработано</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="total-requests">
+                            <span class="total-label">Всего на рассмотрении:</span>
+                            <span class="total-count" id="total-employee-requests">7</span>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <!-- Универсальный виджет подачи заявок -->
+                <div class="widget-card">
+                    <div class="widget-header">
+                        <h3 id="request-widget-title">Подача заявки</h3>
+                        <i class="fas fa-clipboard-list widget-icon" id="request-widget-icon"></i>
+                    </div>
+                    <div class="widget-content">
+                        <form class="request-form" id="universal-request-form">
+                            <!-- Выбор типа заявки -->
+                            <div class="form-group">
+                                <label for="request-type">Тип заявки:</label>
+                                <select id="request-type" name="request-type" required 
+                                        aria-describedby="request-type-help"
+                                        aria-label="Выберите тип заявки для подачи">
+                                    <option value="">Выберите тип заявки</option>
+                                    <option value="vacation" class="employee-only">Заявка на отпуск</option>
+                                    <option value="fitness" class="employee-only">Заявка на фитнес</option>
+                                    <option value="remote" class="employee-only">Запрос удаленной работы</option>
+                                    <option value="advance" class="employee-only">Заявка на аванс</option>
+                                    <option value="work-certificate">Справка с места работы</option>
+                                    <option value="income-certificate">Справка о доходах</option>
+                                </select>
+                                <div id="request-type-help" class="sr-only">
+                                    Выберите тип заявки для подачи. Доступные опции зависят от вашей роли в системе.
+                                </div>
+                            </div>
+
+                            <!-- Динамические поля для заявки на отпуск -->
+                            <div id="vacation-fields" class="dynamic-fields" style="display: none;">
+                                <div class="form-group">
+                                    <label for="vacation-start">Дата начала:</label>
+                                    <input type="date" id="vacation-start" name="start-date">
+                                </div>
+                                <div class="form-group">
+                                    <label for="vacation-end">Дата окончания:</label>
+                                    <input type="date" id="vacation-end" name="end-date">
+                                </div>
+                                <div class="form-group">
+                                    <label for="vacation-reason">Причина:</label>
+                                    <select id="vacation-reason" name="reason">
+                                        <option value="annual">Ежегодный отпуск</option>
+                                        <option value="personal">Личные обстоятельства</option>
+                                        <option value="medical">Лечение</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <!-- Динамические поля для заявки на фитнес -->
+                            <div id="fitness-fields" class="dynamic-fields" style="display: none;">
+                                <div class="form-group">
+                                    <label for="fitness-type">Тип занятий:</label>
+                                    <select id="fitness-type" name="fitness-type">
+                                        <option value="gym">Тренажерный зал</option>
+                                        <option value="yoga">Йога</option>
+                                        <option value="swimming">Бассейн</option>
+                                        <option value="personal">Персональный тренер</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="fitness-start">Дата начала:</label>
+                                    <input type="date" id="fitness-start" name="start-date">
+                                </div>
+                                <div class="form-group">
+                                    <label for="fitness-duration">Длительность:</label>
+                                    <select id="fitness-duration" name="duration">
+                                        <option value="1">1 месяц</option>
+                                        <option value="3">3 месяца</option>
+                                        <option value="6">6 месяцев</option>
+                                        <option value="12">1 год</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <!-- Динамические поля для удаленной работы -->
+                            <div id="remote-fields" class="dynamic-fields" style="display: none;">
+                                <div class="form-group">
+                                    <label for="remote-type">Тип работы:</label>
+                                    <select id="remote-type" name="remote-type">
+                                        <option value="full">Полностью удаленно</option>
+                                        <option value="hybrid">Гибридный режим</option>
+                                        <option value="temporary">Временно</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="remote-start">Дата начала:</label>
+                                    <input type="date" id="remote-start" name="start-date">
+                                </div>
+                                <div class="form-group">
+                                    <label for="remote-end">Дата окончания:</label>
+                                    <input type="date" id="remote-end" name="end-date">
+                                </div>
+                                <div class="form-group">
+                                    <label for="remote-reason">Обоснование:</label>
+                                    <textarea id="remote-reason" name="reason" rows="2" placeholder="Укажите причину запроса"></textarea>
+                                </div>
+                            </div>
+
+                            <!-- Динамические поля для заявки на аванс -->
+                            <div id="advance-fields" class="dynamic-fields" style="display: none;">
+                                <div class="form-group">
+                                    <label for="advance-amount">Сумма аванса (тенге):</label>
+                                    <input type="number" id="advance-amount" name="amount" min="1000" max="500000" step="1000" placeholder="Например: 100000">
+                                </div>
+                                <div class="form-group">
+                                    <label for="advance-purpose">Цель получения:</label>
+                                    <select id="advance-purpose" name="purpose">
+                                        <option value="personal">Личные нужды</option>
+                                        <option value="medical">Медицинские расходы</option>
+                                        <option value="education">Обучение</option>
+                                        <option value="travel">Командировочные</option>
+                                        <option value="other">Другое</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="advance-date">Желаемая дата получения:</label>
+                                    <input type="date" id="advance-date" name="date">
+                                </div>
+                                <div class="form-group">
+                                    <label for="advance-comment">Комментарий (опционально):</label>
+                                    <textarea id="advance-comment" name="comment" rows="2" placeholder="Дополнительная информация"></textarea>
+                                </div>
+                            </div>
+
+                            <!-- Динамические поля для справки с места работы -->
+                            <div id="work-certificate-fields" class="dynamic-fields" style="display: none;">
+                                <div class="form-group">
+                                    <label for="work-cert-purpose">Цель получения справки:</label>
+                                    <select id="work-cert-purpose" name="purpose">
+                                        <option value="bank">Для банка</option>
+                                        <option value="visa">Для визы</option>
+                                        <option value="loan">Для кредита</option>
+                                        <option value="rental">Для аренды жилья</option>
+                                        <option value="government">Для госучреждений</option>
+                                        <option value="other">Другое</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="work-cert-language">Язык справки:</label>
+                                    <select id="work-cert-language" name="language">
+                                        <option value="kazakh">Казахский</option>
+                                        <option value="russian">Русский</option>
+                                        <option value="english">Английский</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="work-cert-date">Желаемая дата получения:</label>
+                                    <input type="date" id="work-cert-date" name="date">
+                                </div>
+                                <div class="form-group">
+                                    <label for="work-cert-comment">Дополнительные требования (опционально):</label>
+                                    <textarea id="work-cert-comment" name="comment" rows="2" placeholder="Укажите дополнительные требования к справке"></textarea>
+                                </div>
+                            </div>
+
+                            <!-- Динамические поля для справки о доходах -->
+                            <div id="income-certificate-fields" class="dynamic-fields" style="display: none;">
+                                <div class="form-group">
+                                    <label for="income-cert-period">Период для справки:</label>
+                                    <select id="income-cert-period" name="period">
+                                        <option value="3months">За последние 3 месяца</option>
+                                        <option value="6months">За последние 6 месяцев</option>
+                                        <option value="12months">За последний год</option>
+                                        <option value="custom">Указать период</option>
+                                    </select>
+                                </div>
+                                <div id="custom-period-fields" style="display: none;">
+                                    <div class="form-group">
+                                        <label for="income-cert-from">С даты:</label>
+                                        <input type="date" id="income-cert-from" name="date-from">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="income-cert-to">По дату:</label>
+                                        <input type="date" id="income-cert-to" name="date-to">
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="income-cert-purpose">Цель получения справки:</label>
+                                    <select id="income-cert-purpose" name="purpose">
+                                        <option value="bank">Для банка</option>
+                                        <option value="loan">Для кредита</option>
+                                        <option value="mortgage">Для ипотеки</option>
+                                        <option value="visa">Для визы</option>
+                                        <option value="government">Для госучреждений</option>
+                                        <option value="other">Другое</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="income-cert-language">Язык справки:</label>
+                                    <select id="income-cert-language" name="language">
+                                        <option value="kazakh">Казахский</option>
+                                        <option value="russian">Русский</option>
+                                        <option value="english">Английский</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="income-cert-date">Желаемая дата получения:</label>
+                                    <input type="date" id="income-cert-date" name="date">
+                                </div>
+                                <div class="form-group">
+                                    <label for="income-cert-comment">Дополнительные требования (опционально):</label>
+                                    <textarea id="income-cert-comment" name="comment" rows="2" placeholder="Укажите дополнительные требования к справке"></textarea>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="submit-btn" id="submit-request-btn" style="display: none;">Подать заявку</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Виджет расписания -->
+                <div class="widget-card schedule-widget">
+                    <div class="widget-header">
+                        <h3>Мое расписание</h3>
+                        <i class="fas fa-calendar widget-icon"></i>
+                    </div>
+                    <div class="widget-content">
+                        <div class="schedule-date">
+                            <h4><i class="fas fa-calendar-day"></i> Сегодня, 31 июля</h4>
+                        </div>
+                        <div class="schedule-list">
+                            <div class="schedule-item current">
+                                <div class="schedule-time">09:00</div>
+                                <div class="schedule-details">
+                                    <div class="schedule-event">Совещание команды IT отдела</div>
+                                    <div class="schedule-location"><i class="fas fa-map-marker-alt"></i> Переговорная 3А</div>
+                                </div>
+                                <div class="schedule-status active">Текущее</div>
+                            </div>
+                            <div class="schedule-item">
+                                <div class="schedule-time">10:30</div>
+                                <div class="schedule-details">
+                                    <div class="schedule-event">Анализ бизнес-процессов</div>
+                                    <div class="schedule-location"><i class="fas fa-laptop"></i> Удаленно</div>
+                                </div>
+                                <div class="schedule-status upcoming">Предстоящее</div>
+                            </div>
+                            <div class="schedule-item">
+                                <div class="schedule-time">12:00</div>
+                                <div class="schedule-details">
+                                    <div class="schedule-event">Обеденный перерыв</div>
+                                    <div class="schedule-location"><i class="fas fa-utensils"></i> Корпоративная столовая</div>
+                                </div>
+                                <div class="schedule-status break">Перерыв</div>
+                            </div>
+                            <div class="schedule-item">
+                                <div class="schedule-time">13:00</div>
+                                <div class="schedule-details">
+                                    <div class="schedule-event">Ревью кода с командой разработки</div>
+                                    <div class="schedule-location"><i class="fas fa-users"></i> Переговорная 1B</div>
+                                </div>
+                                <div class="schedule-status upcoming">Предстоящее</div>
+                            </div>
+                            <div class="schedule-item">
+                                <div class="schedule-time">14:30</div>
+                                <div class="schedule-details">
+                                    <div class="schedule-event">Презентация проекта руководству</div>
+                                    <div class="schedule-location"><i class="fas fa-building"></i> Конференц-зал</div>
+                                </div>
+                                <div class="schedule-status important">Важное</div>
+                            </div>
+                            <div class="schedule-item">
+                                <div class="schedule-time">16:00</div>
+                                <div class="schedule-details">
+                                    <div class="schedule-event">1-на-1 встреча с руководителем</div>
+                                    <div class="schedule-location"><i class="fas fa-user-tie"></i> Кабинет руководителя</div>
+                                </div>
+                                <div class="schedule-status upcoming">Предстоящее</div>
+                            </div>
+                            <div class="schedule-item">
+                                <div class="schedule-time">17:15</div>
+                                <div class="schedule-details">
+                                    <div class="schedule-event">Планирование спринта</div>
+                                    <div class="schedule-location"><i class="fas fa-tasks"></i> Переговорная 2А</div>
+                                </div>
+                                <div class="schedule-status upcoming">Предстоящее</div>
+                            </div>
+                            <div class="schedule-item">
+                                <div class="schedule-time">18:30</div>
+                                <div class="schedule-details">
+                                    <div class="schedule-event">Тренинг по авиационной безопасности</div>
+                                    <div class="schedule-location"><i class="fas fa-graduation-cap"></i> Учебный центр</div>
+                                </div>
+                                <div class="schedule-status training">Обучение</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Виджет бронирования -->
+                <div class="widget-card">
+                    <div class="widget-header">
+                        <h3>Бронирование</h3>
+                        <i class="fas fa-calendar-check widget-icon"></i>
+                    </div>
+                    <div class="widget-content">
+                        <div class="booking-type-options">
+                            <div class="booking-type-card" data-action="open-openspace-modal">
+                                <div class="type-icon">🏢</div>
+                                <h4>OpenSpace</h4>
+                                <p>Бронирование рабочего места</p>
+                            </div>
+                            <div class="booking-type-card" data-action="open-conference-modal">
+                                <div class="type-icon">🏛️</div>
+                                <h4>Conference</h4>
+                                <p>Бронирование переговорной</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Виджет геймификации -->
+                <div class="widget-card">
+                    <div class="widget-header">
+                        <h3>Мои достижения</h3>
+                        <i class="fas fa-trophy widget-icon"></i>
+                    </div>
+                    <div class="widget-content">
+                        <div class="achievements-list">
+                            <div class="achievement-item">
+                                <div class="achievement-info">
+                                    <div class="achievement-title">Выполненные задачи</div>
+                                </div>
+                                <div class="achievement-progress">
+                                    <div class="circular-progress">
+                                        <svg class="circular-chart" viewBox="0 0 36 36">
+                                            <path class="circle-bg"
+                                                d="M18 2.0845
+                                                   a 15.9155 15.9155 0 0 1 0 31.831
+                                                   a 15.9155 15.9155 0 0 1 0 -31.831"
+                                            />
+                                            <path class="circle" id="requests-circle"
+                                                d="M18 2.0845
+                                                   a 15.9155 15.9155 0 0 1 0 31.831
+                                                   a 15.9155 15.9155 0 0 1 0 -31.831"
+                                            />
+                                            <text x="18" y="20.35" class="percentage">92%</text>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="achievement-item">
+                                <div class="achievement-info">
+                                    <div class="achievement-title">Заполненность профиля</div>
+                                </div>
+                                <div class="achievement-progress">
+                                    <div class="circular-progress">
+                                        <svg class="circular-chart" viewBox="0 0 36 36">
+                                            <path class="circle-bg"
+                                                d="M18 2.0845
+                                                   a 15.9155 15.9155 0 0 1 0 31.831
+                                                   a 15.9155 15.9155 0 0 1 0 -31.831"
+                                            />
+                                            <path class="circle" id="profile-circle"
+                                                d="M18 2.0845
+                                                   a 15.9155 15.9155 0 0 1 0 31.831
+                                                   a 15.9155 15.9155 0 0 1 0 -31.831"
+                                            />
+                                            <text x="18" y="20.35" class="percentage">85%</text>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="achievement-item">
+                                <div class="achievement-info">
+                                    <div class="achievement-title">Уровень активности</div>
+                                </div>
+                                <div class="achievement-progress">
+                                    <div class="circular-progress">
+                                        <svg class="circular-chart" viewBox="0 0 36 36">
+                                            <path class="circle-bg"
+                                                d="M18 2.0845
+                                                   a 15.9155 15.9155 0 0 1 0 31.831
+                                                   a 15.9155 15.9155 0 0 1 0 -31.831"
+                                            />
+                                            <path class="circle" id="activity-circle"
+                                                d="M18 2.0845
+                                                   a 15.9155 15.9155 0 0 1 0 31.831
+                                                   a 15.9155 15.9155 0 0 1 0 -31.831"
+                                            />
+                                            <text x="18" y="20.35" class="percentage">78%</text>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="achievements-badges">
+                            <div class="badge earned" title="Первая заявка">🎯</div>
+                            <div class="badge earned" title="10 заявок">📋</div>
+                            <div class="badge pending" title="50 заявок">🏆</div>
+                            <div class="badge pending" title="100% профиль">⭐</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Виджет популярных ссылок -->
+                <div class="widget-card">
+                    <div class="widget-header">
+                        <h3>Популярные ссылки</h3>
+                        <i class="fas fa-link widget-icon"></i>
+                    </div>
+                    <div class="widget-content">
+                        <div class="popular-links" style="display: flex; flex-direction: column; gap: 8px;">
+                            <!-- Ссылка для сотрудников -->
+                            <a href="#" class="link-item employee-only" data-action="show-unavailable" data-title="Льготные билеты" data-message="Функция временно недоступна" data-contact="Обратитесь в отдел продаж" style="display: flex !important; align-items: center !important; padding: 12px 16px; background: #F5F7FA; border-radius: 12px; text-decoration: none; color: inherit; border: 1px solid transparent;">
+                                <div class="link-icon">
+                                    <i class="fas fa-ticket-alt"></i>
+                                </div>
+                                <div class="link-details">
+                                    <div class="link-title">Льготные билеты</div>
+                                    <div class="link-description">Специальные тарифы для сотрудников</div>
+                                </div>
+                                <div class="link-arrow">
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+                            </a>
+                            
+                            <!-- Ссылка для сотрудников -->
+                            <a href="#" class="link-item employee-only" data-action="show-unavailable" data-title="Партнерские билеты" data-message="Функция покупки партнерских билетов временно недоступна" data-contact="Обратитесь к менеджеру" style="display: flex !important; align-items: center !important; padding: 12px 16px; background: #F5F7FA; border-radius: 12px; text-decoration: none; color: inherit; border: 1px solid transparent;">
+                                <div class="link-icon">
+                                    <i class="fas fa-handshake"></i>
+                                </div>
+                                <div class="link-details">
+                                    <div class="link-title">Партнерские билеты</div>
+                                    <div class="link-description">Другие авиакомпании</div>
+                                </div>
+                                <div class="link-arrow">
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+                            </a>
+                            
+                            <!-- О компании - для всех -->
+                            <a href="#" class="link-item" data-page="about" style="display: flex !important; align-items: center !important; padding: 12px 16px; background: #F5F7FA; border-radius: 12px; text-decoration: none; color: inherit; border: 1px solid transparent;">
+                                <div class="link-icon">
+                                    <i class="fas fa-building"></i>
+                                </div>
+                                <div class="link-details">
+                                    <div class="link-title">О компании</div>
+                                    <div class="link-description">История и достижения</div>
+                                </div>
+                                <div class="link-arrow">
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+                            </a>
+                            
+                            <!-- Ссылка для сотрудников -->
+                            <a href="#" class="link-item employee-only" data-page="communities" style="display: flex !important; align-items: center !important; padding: 12px 16px; background: #F5F7FA; border-radius: 12px; text-decoration: none; color: inherit; border: 1px solid transparent;">
+                                <div class="link-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <div class="link-details">
+                                    <div class="link-title">Сообщества</div>
+                                    <div class="link-description">Внерабочие встречи по интересам</div>
+                                </div>
+                                <div class="link-arrow">
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+                            </a>
+                            
+                            <!-- Ссылка для сотрудников -->
+                            <a href="#" class="link-item employee-only" data-action="show-unavailable" data-title="Ежегодная оценка" data-message="Функция временно недоступна" data-contact="HR-отдел: +7 (727) 258-88-88" style="display: flex !important; align-items: center !important; padding: 12px 16px; background: #F5F7FA; border-radius: 12px; text-decoration: none; color: inherit; border: 1px solid transparent;">
+                                <div class="link-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <div class="link-details">
+                                    <div class="link-title">Ежегодная оценка</div>
+                                    <div class="link-description">Система оценки производительности</div>
+                                </div>
+                                <div class="link-arrow">
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Виджет вакансий компании -->
+                <div class="widget-card">
+                    <div class="widget-header">
+                        <h3>Вакансии компании</h3>
+                        <i class="fas fa-briefcase widget-icon"></i>
+                    </div>
+                    <div class="widget-content">
+                        <div class="vacancies-list">
+                            <div class="vacancy-item" data-action="open-job-modal" data-job-id="pilot" data-title="Второй пилот Boeing 737" data-type="Полная занятость" data-location="Алматы" data-description="Управление воздушным судном Boeing 737, соблюдение международных стандартов безопасности, работа в составе экипажа">
+                                <div class="vacancy-header">
+                                    <div class="vacancy-title">Второй пилот Boeing 737</div>
+                                    <div class="vacancy-type">Полная занятость</div>
+                                </div>
+                                <div class="vacancy-details">
+                                    <span class="vacancy-location">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        Алматы
+                                    </span>
+                                    <span class="vacancy-department">Летный состав</span>
+                                </div>
+                            </div>
+                            
+                            <div class="vacancy-item" data-action="open-job-modal" data-job-id="engineer" data-title="Инженер по техническому обслуживанию" data-type="Полная занятость" data-location="Алматы" data-description="Техническое обслуживание и ремонт воздушных судов, контроль качества выполненных работ, ведение технической документации">
+                                <div class="vacancy-header">
+                                    <div class="vacancy-title">Инженер по техническому обслуживанию</div>
+                                    <div class="vacancy-type">Полная занятость</div>
+                                </div>
+                                <div class="vacancy-details">
+                                    <span class="vacancy-location">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        Алматы
+                                    </span>
+                                    <span class="vacancy-department">Техническая служба</span>
+                                </div>
+                            </div>
+                            
+                            <div class="vacancy-item" data-action="open-job-modal" data-job-id="manager" data-title="Менеджер по продажам" data-type="Полная занятость" data-location="Нур-Султан" data-description="Развитие клиентской базы, продажа авиабилетов корпоративным клиентам, работа с турагентствами и партнерами">
+                                <div class="vacancy-header">
+                                    <div class="vacancy-title">Менеджер по продажам</div>
+                                    <div class="vacancy-type">Полная занятость</div>
+                                </div>
+                                <div class="vacancy-details">
+                                    <span class="vacancy-location">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        Нур-Султан
+                                    </span>
+                                    <span class="vacancy-department">Отдел продаж</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Виджет самообслуживания руководителя (заменяет Вакансии для менеджеров) -->
+                <div class="widget-card manager-only manager-replacement">
+                    <div class="widget-header">
+                        <h3>Самообслуживание руководителя</h3>
+                        <i class="fas fa-user-tie widget-icon"></i>
+                    </div>
+                    <div class="widget-content">
+                        <div class="self-service-actions">
+                            <button class="hr-system-btn" data-action="open-hr-system">
+                                <div class="btn-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <div class="btn-content">
+                                    <div class="btn-title">Перейти в кадровую систему</div>
+                                    <div class="btn-description">Управление персоналом и HR-процессами</div>
+                                </div>
+                                <div class="btn-arrow">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </div>
+                            </button>
+                            
+                            <button class="action-btn secondary" data-action="show-coming-soon" data-feature="Аналитика команды">
+                                <div class="btn-icon">
+                                    <i class="fas fa-chart-bar"></i>
+                                </div>
+                                <div class="btn-content">
+                                    <div class="btn-title">Аналитика команды</div>
+                                    <div class="btn-description">Отчеты и статистика по сотрудникам</div>
+                                </div>
+                            </button>
+                            
+                            <button class="action-btn secondary" data-action="show-coming-soon" data-feature="Планирование смен">
+                                <div class="btn-icon">
+                                    <i class="fas fa-calendar-alt"></i>
+                                </div>
+                                <div class="btn-content">
+                                    <div class="btn-title">Планирование смен</div>
+                                    <div class="btn-description">Управление графиками работы</div>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Страница заявок (скрыта по умолчанию) -->
+        <div id="requests" class="page-content">
+            <h2>Мои заявки</h2>
+            <div class="requests-table">
+                <div class="table-header">
+                    <span>№</span>
+                    <span>Тип заявки</span>
+                    <span>Дата создания</span>
+                    <span>Статус</span>
+                    <span>Комментарий</span>
+                </div>
+                <div class="table-row employee-only">
+                    <span>#001</span>
+                    <span>Отпуск</span>
+                    <span>20.07.2025</span>
+                    <span class="status approved" aria-label="Статус заявки: Одобрено">
+                        <span class="sr-only">Статус: </span>
+                        <i class="fas fa-check" aria-hidden="true"></i>
+                        Одобрено
+                    </span>
+                    <span>15-29 августа</span>
+                </div>
+                <div class="table-row employee-only">
+                    <span>#002</span>
+                    <span>Удаленная работа</span>
+                    <span>22.07.2025</span>
+                    <span class="status approved" aria-label="Статус заявки: Одобрено">
+                        <span class="sr-only">Статус: </span>
+                        <i class="fas fa-check" aria-hidden="true"></i>
+                        Одобрено
+                    </span>
+                    <span>Гибридный режим</span>
+                </div>
+                <div class="table-row employee-only">
+                    <span>#003</span>
+                    <span>Фитнес</span>
+                    <span>25.07.2025</span>
+                    <span class="status approved" aria-label="Статус заявки: Одобрено">
+                        <span class="sr-only">Статус: </span>
+                        <i class="fas fa-check" aria-hidden="true"></i>
+                        Одобрено
+                    </span>
+                    <span>Тренажерный зал</span>
+                </div>
+                <div class="table-row employee-only">
+                    <span>#004</span>
+                    <span>Аванс</span>
+                    <span>28.07.2025</span>
+                    <span class="status rejected">Отклонено</span>
+                    <span>Превышен лимит</span>
+                </div>
+                <div class="table-row employee-only">
+                    <span>#005</span>
+                    <span>Отпуск</span>
+                    <span>29.07.2025</span>
+                    <span class="status pending" aria-label="Статус заявки: В обработке">
+                        <span class="sr-only">Статус: </span>
+                        <i class="fas fa-clock" aria-hidden="true"></i>
+                        В обработке
+                    </span>
+                    <span>Новогодние праздники</span>
+                </div>
+                <div class="table-row">
+                    <span>#006</span>
+                    <span>Справка о доходах</span>
+                    <span>30.07.2025</span>
+                    <span class="status approved" aria-label="Статус заявки: Одобрено">
+                        <span class="sr-only">Статус: </span>
+                        <i class="fas fa-check" aria-hidden="true"></i>
+                        Одобрено
+                    </span>
+                    <span>За последние 6 месяцев</span>
+                </div>
+                <div class="table-row">
+                    <span>#007</span>
+                    <span>Справка о доходах</span>
+                    <span>02.08.2025</span>
+                    <span class="status pending" aria-label="Статус заявки: В обработке">
+                        <span class="sr-only">Статус: </span>
+                        <i class="fas fa-clock" aria-hidden="true"></i>
+                        В обработке
+                    </span>
+                    <span>За последний год</span>
+                </div>
+                <div class="table-row employee-only">
+                    <span>#008</span>
+                    <span>Справка с места работы</span>
+                    <span>05.08.2025</span>
+                    <span class="status approved" aria-label="Статус заявки: Одобрено">
+                        <span class="sr-only">Статус: </span>
+                        <i class="fas fa-check" aria-hidden="true"></i>
+                        Одобрено
+                    </span>
+                    <span>Для банка</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Страница заявок сотрудников (только для руководителя) -->
+        <div id="employee-requests" class="page-content manager-only">
+            
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <button class="filter-btn active" data-filter="all">Все заявки</button>
+                    <button class="filter-btn" data-filter="urgent">Срочные</button>
+                    <button class="filter-btn" data-filter="pending">На рассмотрении</button>
+                    <button class="filter-btn" data-filter="approved">Одобренные</button>
+                </div>
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Поиск по сотруднику или типу заявки">
+                </div>
+            </div>
+            
+            <div class="requests-grid">
+                <!-- Срочная заявка -->
+                <div class="request-card urgent" data-status="urgent">
+                    <div class="card-header">
+                        <div class="request-id">#E003</div>
+                        <div class="priority-badge urgent">
+                            <i class="fas fa-exclamation-triangle"></i>
+                            <span>Срочно</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="employee-info">
+                            <div class="employee-avatar">
+                                <img src="https://images.dog.ceo/breeds/bulldog-boston/20200710_175944.jpg" alt="Дана Нурланова">
+                            </div>
+                            <div class="employee-details">
+                                <h4>Дана Нурланова</h4>
+                                <span class="department">Финансовый отдел</span>
+                            </div>
+                        </div>
+                        <div class="request-info">
+                            <div class="request-type">
+                                <i class="fas fa-money-bill-wave"></i>
+                                <span>Заявка на аванс</span>
+                            </div>
+                            <div class="request-date">08 августа 2025</div>
+                            <div class="request-details">Сумма: 150,000 тенге</div>
+                        </div>
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn-modern btn-approve">
+                            <i class="fas fa-check"></i>
+                            Одобрить
+                        </button>
+                        <button class="btn-modern btn-reject">
+                            <i class="fas fa-times"></i>
+                            Отклонить
+                        </button>
+                        <button class="btn-modern btn-details">
+                            <i class="fas fa-eye"></i>
+                            Подробнее
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Обычная заявка -->
+                <div class="request-card" data-status="pending">
+                    <div class="card-header">
+                        <div class="request-id">#E001</div>
+                        <div class="priority-badge normal">
+                            <i class="fas fa-clock"></i>
+                            <span>На рассмотрении</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="employee-info">
+                            <div class="employee-avatar">
+                                <img src="https://images.dog.ceo/breeds/labrador/n02099712_1590.jpg" alt="Анна Петрова">
+                            </div>
+                            <div class="employee-details">
+                                <h4>Анна Петрова</h4>
+                                <span class="department">HR отдел</span>
+                            </div>
+                        </div>
+                        <div class="request-info">
+                            <div class="request-type">
+                                <i class="fas fa-umbrella-beach"></i>
+                                <span>Заявка на отпуск</span>
+                            </div>
+                            <div class="request-date">10 августа 2025</div>
+                            <div class="request-details">15-29 августа (14 дней)</div>
+                        </div>
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn-modern btn-approve">
+                            <i class="fas fa-check"></i>
+                            Одобрить
+                        </button>
+                        <button class="btn-modern btn-reject">
+                            <i class="fas fa-times"></i>
+                            Отклонить
+                        </button>
+                        <button class="btn-modern btn-details">
+                            <i class="fas fa-eye"></i>
+                            Подробнее
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Срочная заявка -->
+                <div class="request-card urgent" data-status="urgent">
+                    <div class="card-header">
+                        <div class="request-id">#E006</div>
+                        <div class="priority-badge urgent">
+                            <i class="fas fa-exclamation-triangle"></i>
+                            <span>Срочно</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="employee-info">
+                            <div class="employee-avatar">
+                                <img src="https://images.dog.ceo/breeds/golden-retriever/20200710_175945.jpg" alt="Владимир Ким">
+                            </div>
+                            <div class="employee-details">
+                                <h4>Владимир Ким</h4>
+                                <span class="department">IT отдел</span>
+                            </div>
+                        </div>
+                        <div class="request-info">
+                            <div class="request-type">
+                                <i class="fas fa-umbrella-beach"></i>
+                                <span>Заявка на отпуск</span>
+                            </div>
+                            <div class="request-date">05 августа 2025</div>
+                            <div class="request-details">По семейным обстоятельствам</div>
+                        </div>
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn-modern btn-approve">
+                            <i class="fas fa-check"></i>
+                            Одобрить
+                        </button>
+                        <button class="btn-modern btn-reject">
+                            <i class="fas fa-times"></i>
+                            Отклонить
+                        </button>
+                        <button class="btn-modern btn-details">
+                            <i class="fas fa-eye"></i>
+                            Подробнее
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Обычная заявка -->
+                <div class="request-card" data-status="pending">
+                    <div class="card-header">
+                        <div class="request-id">#E002</div>
+                        <div class="priority-badge normal">
+                            <i class="fas fa-clock"></i>
+                            <span>На рассмотрении</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="employee-info">
+                            <div class="employee-avatar">
+                                <img src="https://images.dog.ceo/breeds/husky/n02110185_1469.jpg" alt="Марат Алимов">
+                            </div>
+                            <div class="employee-details">
+                                <h4>Марат Алимов</h4>
+                                <span class="department">Маркетинг</span>
+                            </div>
+                        </div>
+                        <div class="request-info">
+                            <div class="request-type">
+                                <i class="fas fa-home"></i>
+                                <span>Удаленная работа</span>
+                            </div>
+                            <div class="request-date">09 августа 2025</div>
+                            <div class="request-details">Гибридный режим</div>
+                        </div>
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn-modern btn-approve">
+                            <i class="fas fa-check"></i>
+                            Одобрить
+                        </button>
+                        <button class="btn-modern btn-reject">
+                            <i class="fas fa-times"></i>
+                            Отклонить
+                        </button>
+                        <button class="btn-modern btn-details">
+                            <i class="fas fa-eye"></i>
+                            Подробнее
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Одобренная заявка -->
+                <div class="request-card approved" data-status="approved">
+                    <div class="card-header">
+                        <div class="request-id">#E004</div>
+                        <div class="priority-badge approved">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Одобрено</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="employee-info">
+                            <div class="employee-avatar">
+                                <img src="https://images.dog.ceo/breeds/beagle/n02088364_17851.jpg" alt="Олег Сидоров">
+                            </div>
+                            <div class="employee-details">
+                                <h4>Олег Сидоров</h4>
+                                <span class="department">Продажи</span>
+                            </div>
+                        </div>
+                        <div class="request-info">
+                            <div class="request-type">
+                                <i class="fas fa-dumbbell"></i>
+                                <span>Заявка на фитнес</span>
+                            </div>
+                            <div class="request-date">07 августа 2025</div>
+                            <div class="request-details">Тренажерный зал (3 месяца)</div>
+                        </div>
+                    </div>
+                    <div class="card-actions">
+                        <span class="completed-badge">
+                            <i class="fas fa-check"></i>
+                            Обработано
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Обычная заявка -->
+                <div class="request-card" data-status="pending">
+                    <div class="card-header">
+                        <div class="request-id">#E005</div>
+                        <div class="priority-badge normal">
+                            <i class="fas fa-clock"></i>
+                            <span>На рассмотрении</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="employee-info">
+                            <div class="employee-avatar">
+                                <img src="https://images.dog.ceo/breeds/poodle-toy/n02113624_2485.jpg" alt="Айгерим Касымова">
+                            </div>
+                            <div class="employee-details">
+                                <h4>Айгерим Касымова</h4>
+                                <span class="department">Бухгалтерия</span>
+                            </div>
+                        </div>
+                        <div class="request-info">
+                            <div class="request-type">
+                                <i class="fas fa-file-alt"></i>
+                                <span>Справка с места работы</span>
+                            </div>
+                            <div class="request-date">06 августа 2025</div>
+                            <div class="request-details">Для банка</div>
+                        </div>
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn-modern btn-approve">
+                            <i class="fas fa-check"></i>
+                            Одобрить
+                        </button>
+                        <button class="btn-modern btn-reject">
+                            <i class="fas fa-times"></i>
+                            Отклонить
+                        </button>
+                        <button class="btn-modern btn-details">
+                            <i class="fas fa-eye"></i>
+                            Подробнее
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Страница новостей (скрыта по умолчанию) -->
+        <div id="news" class="page-content">
+            <h2>Новости</h2>
+            
+            <div class="news-categories">
+                <!-- Общедоступные новости -->
+                <div class="news-section">
+                    <div class="section-header">
+                        <h3><i class="fas fa-globe"></i> Общедоступные новости</h3>
+                        <span class="section-subtitle">Пресс-релизы и публичная информация</span>
+                    </div>
+                    <div class="news-container">
+                        <div class="news-grid">
+                            <article class="news-card public">
+                                <h4>Запуск новых рейсов в Дубай и Стамбул</h4>
+                                <p class="news-excerpt">Air Astana расширяет свою маршрутную сеть, запуская новые регулярные рейсы в популярные направления Ближнего Востока и Европы. Новые маршруты начнут работу с сентября 2025 года.</p>
+                                <span class="news-date">29 июля 2025</span>
+                            </article>
+                            
+                            <article class="news-card public">
+                                <h4>Обновление флота: поставка новых Airbus A321XLR</h4>
+                                <p class="news-excerpt">Компания получила первые самолеты нового поколения для дальнемагистральных рейсов с улучшенной топливной эффективностью. Всего запланировано получение 8 воздушных судов до конца года.</p>
+                                <span class="news-date">27 июля 2025</span>
+                            </article>
+                            
+                            <article class="news-card public">
+                                <h4>Внедрение экологичных технологий в авиапарке</h4>
+                                <p class="news-excerpt">Инициативы по снижению углеродного следа включают использование биотоплива и оптимизацию маршрутов для экономии горючего. Air Astana стремится к углеродной нейтральности к 2030 году.</p>
+                                <span class="news-date">26 июля 2025</span>
+                            </article>
+                            
+                            <article class="news-card public">
+                                <h4>Расширение программы лояльности Nomad Club</h4>
+                                <p class="news-excerpt">Новые привилегии и партнеры программы лояльности для постоянных клиентов. Добавлены отели сети Rixos, рестораны и автопрокат со скидками до 30%. Участников программы уже более 500 тысяч.</p>
+                                <span class="news-date">25 июля 2025</span>
+                            </article>
+                            
+                            <article class="news-card public">
+                                <h4>Открытие нового VIP-зала в аэропорту Нур-Султан</h4>
+                                <p class="news-excerpt">Современный бизнес-зал площадью 1200 м² с улучшенным сервисом и новыми удобствами для пассажиров бизнес-класса. Зал оборудован бизнес-центром, SPA-зоной и детской игровой комнатой.</p>
+                                <span class="news-date">23 июля 2025</span>
+                            </article>
+                            
+                            <article class="news-card public">
+                                <h4>Празднование 25-летия Air Astana</h4>
+                                <p class="news-excerpt">В этом году наша компания отмечает 25 лет успешной работы на авиационном рынке. Запланированы торжественные мероприятия для сотрудников и специальные предложения для пассажиров. Основные торжества пройдут 15 сентября.</p>
+                                <span class="news-date">19 июля 2025</span>
+                            </article>
+                            
+                            <article class="news-card public">
+                                <h4>Открытие новых направлений в Центральную Азию</h4>
+                                <p class="news-excerpt">Air Astana запускает регулярные рейсы в Ташкент, Бишкек и Душанбе. Полеты начнутся с октября 2025 года. Это укрепит позиции компании как ведущего авиаперевозчика региона и улучшит связность между странами.</p>
+                                <span class="news-date">18 июля 2025</span>
+                            </article>
+                            
+                            <article class="news-card public">
+                                <h4>Участие в международной авиационной выставке</h4>
+                                <p class="news-excerpt">Air Astana примет участие в выставке MAKS-2025 в Москве. Компания представит новые технологии и услуги, а также проведет переговоры с потенциальными партнерами. Делегация отправится 20 августа.</p>
+                                <span class="news-date">13 июля 2025</span>
+                            </article>
+                            
+                            <article class="news-card public">
+                                <h4>Открытие нового учебного центра</h4>
+                                <p class="news-excerpt">В Алматы открывается современный учебный центр для подготовки пилотов и бортпроводников. Центр оснащен новейшими симуляторами и оборудованием. Первые курсы начнутся в сентябре 2025 года.</p>
+                                <span class="news-date">12 июля 2025</span>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Внутренние новости -->
+                <div class="news-section employee-only">
+                    <div class="section-header">
+                        <h3><i class="fas fa-building"></i> Внутренние новости</h3>
+                        <span class="section-subtitle">Информация для сотрудников компании</span>
+                    </div>
+                    <div class="news-container">
+                        <div class="news-grid">
+                            <article class="news-card internal">
+                                <h4>Повышение зарплат сотрудникам на 15%</h4>
+                                <p class="news-excerpt">Компания инвестирует в человеческий капитал и повышает уровень вознаграждения всех категорий сотрудников с 1 августа 2025 года. Индексация затронет все департаменты и должности.</p>
+                                <span class="news-date">29 июля 2025</span>
+                            </article>
+                            
+                            <article class="news-card internal">
+                                <h4>Обновление корпоративной политики удаленной работы</h4>
+                                <p class="news-excerpt">Введены новые правила гибридного рабочего режима. Сотрудники могут работать удаленно до 3 дней в неделю после согласования с руководителем. Полные условия доступны в HR-портале.</p>
+                                <span class="news-date">28 июля 2025</span>
+                            </article>
+                            
+                            <article class="news-card internal">
+                                <h4>Запуск программы корпоративного менторства</h4>
+                                <p class="news-excerpt">Новая программа позволит опытным сотрудникам делиться знаниями с молодыми специалистами. Регистрация открыта до 15 августа. Первые сессии начнутся в сентябре 2025 года.</p>
+                                <span class="news-date">24 июля 2025</span>
+                            </article>
+                            
+                            <article class="news-card internal">
+                                <h4>Корпоративный спортивный турнир - 2025</h4>
+                                <p class="news-excerpt">Приглашаем всех сотрудников принять участие в ежегодном спортивном турнире. Дисциплины: футбол, волейбол, настольный теннис, шахматы. Регистрация команд до 10 августа.</p>
+                                <span class="news-date">22 июля 2025</span>
+                            </article>
+                            
+                            <article class="news-card internal">
+                                <h4>Модернизация корпоративных систем</h4>
+                                <p class="news-excerpt">Планируется обновление CRM и ERP систем. Обучающие сессии для пользователей запланированы на первую неделю августа. Новая система обещает улучшить эффективность работы на 40%.</p>
+                                <span class="news-date">20 июля 2025</span>
+                            </article>
+                            
+                            <article class="news-card internal">
+                                <h4>Внедрение системы электронной отчетности</h4>
+                                <p class="news-excerpt">С августа 2025 года все отчеты переводятся в электронный формат. Это сократит время на обработку документов на 60% и улучшит экологическую эффективность компании. Обучение сотрудников пройдет в течение июля.</p>
+                                <span class="news-date">17 июля 2025</span>
+                            </article>
+                            
+                            <article class="news-card internal">
+                                <h4>Награждение лучших сотрудников года</h4>
+                                <p class="news-excerpt">Подведены итоги конкурса "Сотрудник года 2025". Победители в различных номинациях получат денежные премии и путевки на отдых. Церемония награждения состоится 5 августа в главном офисе.</p>
+                                <span class="news-date">16 июля 2025</span>
+                            </article>
+                            
+                            <article class="news-card internal">
+                                <h4>Запуск программы стажировок для студентов</h4>
+                                <p class="news-excerpt">Air Astana открывает программу летних стажировок для студентов авиационных и технических специальностей. Заявки принимаются до 1 августа. Лучшие стажеры получат предложения о трудоустройстве.</p>
+                                <span class="news-date">15 июля 2025</span>
+                            </article>
+                            
+                            <article class="news-card internal">
+                                <h4>Обновление корпоративного мобильного приложения</h4>
+                                <p class="news-excerpt">Выпущена новая версия мобильного приложения для сотрудников с улучшенным интерфейсом и новыми функциями. Добавлены уведомления о рейсах, чат с коллегами и система подачи заявок через телефон.</p>
+                                <span class="news-date">14 июля 2025</span>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Страница обучения (скрыта по умолчанию) -->
+        <div id="learning" class="page-content">
+            <h2>Обучение и развитие</h2>
+            
+            <div class="learning-grid">
+                <!-- Онлайн курсы -->
+                <div class="learning-section">
+                    <h3><i class="fas fa-laptop"></i> Онлайн курсы</h3>
+                    <div class="course-list">
+                        <div class="course-item">
+                            <div class="course-info">
+                                <h4>Основы авиационной безопасности</h4>
+                                <p>Обязательный курс для всех сотрудников</p>
+                                <div class="course-progress">
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 75%"></div>
+                                    </div>
+                                    <span class="progress-text">75% завершено</span>
+                                </div>
+                            </div>
+                            <button class="course-btn">Продолжить</button>
+                        </div>
+                        
+                        <div class="course-item">
+                            <div class="course-info">
+                                <h4>Цифровая трансформация в авиации</h4>
+                                <p>Современные IT решения в авиационной отрасли</p>
+                                <div class="course-progress">
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 30%"></div>
+                                    </div>
+                                    <span class="progress-text">30% завершено</span>
+                                </div>
+                            </div>
+                            <button class="course-btn">Продолжить</button>
+                        </div>
+                        
+                        <div class="course-item">
+                            <div class="course-info">
+                                <h4>Управление проектами</h4>
+                                <p>Методологии и инструменты проектного управления</p>
+                                <div class="course-status new">Новый курс</div>
+                            </div>
+                            <button class="course-btn primary">Начать</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Оффлайн курсы -->
+                <div class="learning-section">
+                    <h3><i class="fas fa-chalkboard-teacher"></i> Тренинг Академия</h3>
+                    <div class="training-list">
+                        <div class="training-item">
+                            <div class="training-header">
+                                <h4>Лидерство и управление командой</h4>
+                                <span class="training-date">15-17 августа 2025</span>
+                            </div>
+                            <p class="training-desc">Интенсивный 3-дневный тренинг по развитию лидерских качеств</p>
+                            <div class="training-details">
+                                <span><i class="fas fa-map-marker-alt"></i> Алматы, Тренинг центр</span>
+                                <span><i class="fas fa-users"></i> 12/20 мест</span>
+                            </div>
+                            <button class="training-btn">Записаться</button>
+                        </div>
+                        
+                        <div class="training-item">
+                            <div class="training-header">
+                                <h4>Клиентский сервис в авиации</h4>
+                                <span class="training-date">22-23 августа 2025</span>
+                            </div>
+                            <p class="training-desc">Повышение качества обслуживания пассажиров</p>
+                            <div class="training-details">
+                                <span><i class="fas fa-map-marker-alt"></i> Нур-Султан, Офис</span>
+                                <span><i class="fas fa-users"></i> 8/15 мест</span>
+                            </div>
+                            <button class="training-btn">Записаться</button>
+                        </div>
+                        
+                        <div class="training-item">
+                            <div class="training-header">
+                                <h4>Инновации в IT</h4>
+                                <span class="training-date">5-6 сентября 2025</span>
+                            </div>
+                            <p class="training-desc">Современные технологии и их применение в бизнесе</p>
+                            <div class="training-details">
+                                <span><i class="fas fa-map-marker-alt"></i> Алматы, IT Hub</span>
+                                <span><i class="fas fa-users"></i> 15/25 мест</span>
+                            </div>
+                            <button class="training-btn">Записаться</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Страница профиля (скрыта по умолчанию) -->
+        <div id="profile" class="page-content">
+            <h2>Мой профиль</h2>
+            
+            <div class="profile-grid">
+                <!-- Основная информация -->
+                <div class="profile-main">
+                    <div class="profile-info">
+                        <div class="profile-avatar">
+                            <img src="images/6342530545_45ec8696c8_z.jpg" alt="Профиль">
+                        </div>
+                        <div class="profile-details">
+                            <h3>Улан Бакытжан</h3>
+                            <p>Аналитик электронных бизнес систем</p>
+                            <p>Департамент: IT и цифровые технологии</p>
+                            <p>Email: ulan.bakytzan@airastana.com</p>
+                            <p>Телефон: +7 (727) 123-45-67</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Достижения -->
+                <div class="profile-achievements">
+                    <h3><i class="fas fa-trophy"></i> Мои достижения</h3>
+                    <div class="achievement-cards">
+                        <div class="achievement-card">
+                            <div class="achievement-circle">
+                                <svg class="circular-chart" viewBox="0 0 36 36">
+                                    <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                                    <path class="circle" id="profile-requests-circle" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                                    <text x="18" y="20.35" class="percentage">92%</text>
+                                </svg>
+                            </div>
+                            <div class="achievement-info">
+                                <h4>Выполненные задачи</h4>
+                                <p>23 из 25 заявок выполнено</p>
+                            </div>
+                        </div>
+                        
+                        <div class="achievement-card">
+                            <div class="achievement-circle">
+                                <svg class="circular-chart" viewBox="0 0 36 36">
+                                    <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                                    <path class="circle" id="profile-profile-circle" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                                    <text x="18" y="20.35" class="percentage">85%</text>
+                                </svg>
+                            </div>
+                            <div class="achievement-info">
+                                <h4>Заполненность профиля</h4>
+                                <p>Добавьте фото и номер телефона</p>
+                            </div>
+                        </div>
+                        
+                        <div class="achievement-card">
+                            <div class="achievement-circle">
+                                <svg class="circular-chart" viewBox="0 0 36 36">
+                                    <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                                    <path class="circle" id="profile-activity-circle" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                                    <text x="18" y="20.35" class="percentage">78%</text>
+                                </svg>
+                            </div>
+                            <div class="achievement-info">
+                                <h4>Уровень активности</h4>
+                                <p>Высокая активность в системе</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="badges-section">
+                        <h4>Полученные бейджи</h4>
+                        <div class="badges-grid">
+                            <div class="badge earned" title="Первая заявка">🎯</div>
+                            <div class="badge earned" title="10 заявок">📋</div>
+                            <div class="badge pending" title="50 заявок">🏆</div>
+                            <div class="badge pending" title="100% профиль">⭐</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Благодарности -->
+                <div class="profile-recognition">
+                    <h3><i class="fas fa-heart"></i> Благодарности от коллег</h3>
+                    <div class="recognition-list">
+                        <div class="recognition-item">
+                            <div class="recognition-avatar">
+                                <img src="https://images.dog.ceo/breeds/corgi-cardigan/n02113186_8217.jpg" alt="Анна">
+                            </div>
+                            <div class="recognition-content">
+                                <div class="recognition-header">
+                                    <strong>Анна Иванова</strong>
+                                    <span class="recognition-date">3 дня назад</span>
+                                </div>
+                                <p>"Спасибо за помощь с настройкой системы отчетности! Очень быстро и качественно решил все вопросы."</p>
+                                <div class="recognition-category">💻 Техническая поддержка</div>
+                            </div>
+                        </div>
+                        
+                        <div class="recognition-item">
+                            <div class="recognition-avatar">
+                                <img src="https://images.dog.ceo/breeds/shiba/shiba-13.jpg" alt="Максим">
+                            </div>
+                            <div class="recognition-content">
+                                <div class="recognition-header">
+                                    <strong>Максим Петров</strong>
+                                    <span class="recognition-date">1 неделя назад</span>
+                                </div>
+                                <p>"Отличная работа над анализом бизнес-процессов. Рекомендации очень помогли оптимизировать работу отдела."</p>
+                                <div class="recognition-category">📊 Анализ процессов</div>
+                            </div>
+                        </div>
+                        
+                        <div class="recognition-item">
+                            <div class="recognition-avatar">
+                                <img src="https://images.dog.ceo/breeds/spaniel-cocker/n02102318_4769.jpg" alt="Жанара">
+                            </div>
+                            <div class="recognition-content">
+                                <div class="recognition-header">
+                                    <strong>Жанара Сагындыкова</strong>
+                                    <span class="recognition-date">2 недели назад</span>
+                                </div>
+                                <p>"Благодарю за терпение и подробные объяснения во время обучения новых сотрудников. Отличный наставник!"</p>
+                                <div class="recognition-category">👨‍🏫 Наставничество</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Страница сообществ (скрыта по умолчанию) -->
+        <div id="communities" class="page-content">
+            <h2>Сообщества</h2>
+            <p class="page-description">Присоединяйтесь к внерабочим встречам по интересам и находите единомышленников среди коллег</p>
+            
+            <!-- Кнопка создания события -->
+            <div class="create-post-section">
+                <button class="btn btn-primary create-event-btn" id="toggle-create-form">
+                    <i class="fas fa-plus"></i> Создать событие
+                </button>
+                
+                <!-- Форма создания (скрыта по умолчанию) -->
+                <div class="create-post-card" id="create-form" style="display: none;">
+                    <form class="create-post-form" id="create-post-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="post-title">Название события</label>
+                                <input type="text" id="post-title" name="title" required placeholder="Утренняя пробежка">
+                            </div>
+                            <div class="form-group">
+                                <label for="post-category">Категория</label>
+                                <select id="post-category" name="category" required>
+                                    <option value="">Выберите категорию</option>
+                                    <option value="running">🏃‍♂️ Бег</option>
+                                    <option value="fitness">💪 Фитнес</option>
+                                    <option value="other">🎯 Другое</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="post-description">Краткое описание</label>
+                            <textarea id="post-description" name="description" rows="2" placeholder="Где и когда встречаемся..." required></textarea>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary">Создать</button>
+                            <button type="button" class="btn btn-secondary" id="cancel-create">Отмена</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Фильтры -->
+            <div class="community-filters">
+                <div class="filter-buttons">
+                    <button class="btn btn-outline filter-btn active" data-category="all">
+                        Все события
+                    </button>
+                    <button class="btn btn-outline filter-btn" data-category="running">
+                        🏃‍♂️ Бег
+                    </button>
+                    <button class="btn btn-outline filter-btn" data-category="fitness">
+                        💪 Фитнес
+                    </button>
+                    <button class="btn btn-outline filter-btn" data-category="other">
+                        🎯 Другое
+                    </button>
+                </div>
+            </div>
+
+            <!-- Список событий -->
+            <div class="events-container" id="events-container">
+                <div class="event-card" data-category="running">
+                    <div class="event-header">
+                        <div class="event-category">🏃‍♂️ Бег</div>
+                        <div class="event-time">Завтра, 07:00</div>
+                    </div>
+                    <div class="event-content">
+                        <h3>Утренняя пробежка в парке</h3>
+                        <p class="event-location"><i class="fas fa-map-marker-alt"></i> Центральный парк</p>
+                        <p class="event-description">Присоединяйтесь к утренней пробежке! 5-7 км в комфортном темпе.</p>
+                        <div class="event-meta">
+                            <span class="event-author">Марат К.</span>
+                            <span class="event-participants">3/8 участников</span>
+                        </div>
+                    </div>
+                    <div class="event-actions">
+                        <button class="btn btn-primary join-btn">
+                            <i class="fas fa-plus"></i> Присоединиться
+                        </button>
+                    </div>
+                </div>
+
+                <div class="event-card" data-category="fitness">
+                    <div class="event-header">
+                        <div class="event-category">💪 Фитнес</div>
+                        <div class="event-time">Понедельник, 18:30</div>
+                    </div>
+                    <div class="event-content">
+                        <h3>Групповая тренировка</h3>
+                        <p class="event-location"><i class="fas fa-map-marker-alt"></i> Фитнес-центр "Argo"</p>
+                        <p class="event-description">Функциональная тренировка для любого уровня подготовки.</p>
+                        <div class="event-meta">
+                            <span class="event-author">Елена М.</span>
+                            <span class="event-participants">4/6 участников</span>
+                        </div>
+                    </div>
+                    <div class="event-actions">
+                        <button class="btn btn-primary join-btn">
+                            <i class="fas fa-plus"></i> Присоединиться
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Страница льготных билетов (скрыта по умолчанию) -->
+        <div id="discount-tickets" class="page-content">
+            <h2>Льготные билеты</h2>
+            <div class="dashboard-grid">
+                <!-- Виджет информации о льготах -->
+                <div class="widget-card">
+                    <div class="widget-header">
+                        <h3>Информация о льготах</h3>
+                        <i class="fas fa-info-circle widget-icon"></i>
+                    </div>
+                    <div class="widget-content">
+                        <p>Как бывший сотрудник Air Astana, вы имеете право на специальные тарифы:</p>
+                        <div class="benefit-list">
+                            <div class="benefit-item">
+                                <i class="fas fa-percentage"></i>
+                                <span>Скидка 20% на билеты эконом-класса</span>
+                            </div>
+                            <div class="benefit-item">
+                                <i class="fas fa-star"></i>
+                                <span>Скидка 15% на билеты бизнес-класса</span>
+                            </div>
+                            <div class="benefit-item">
+                                <i class="fas fa-calendar-check"></i>
+                                <span>Льготы действуют 2 года после увольнения</span>
+                            </div>
+                            <div class="benefit-item">
+                                <i class="fas fa-ticket-alt"></i>
+                                <span>До 4 льготных билетов в год</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Виджет поиска билетов -->
+                <div class="widget-card">
+                    <div class="widget-header">
+                        <h3>Поиск льготных билетов</h3>
+                        <i class="fas fa-plane widget-icon"></i>
+                    </div>
+                    <div class="widget-content">
+                        <form class="ticket-search-form">
+                            <div class="route-fields">
+                                <div class="form-group">
+                                    <label for="departure-city">Откуда:</label>
+                                    <select id="departure-city" name="departure-city" required>
+                                        <option value="">Выберите город</option>
+                                        <option value="ALA">Алматы (ALA)</option>
+                                        <option value="NUR">Нур-Султан (NUR)</option>
+                                        <option value="CIT">Шымкент (CIT)</option>
+                                        <option value="KGF">Караганда (KGF)</option>
+                                        <option value="UKK">Усть-Каменогорск (UKK)</option>
+                                        <option value="PWQ">Павлодар (PWQ)</option>
+                                        <option value="AKX">Актобе (AKX)</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="arrival-city">Куда:</label>
+                                    <select id="arrival-city" name="arrival-city" required>
+                                        <option value="">Выберите город</option>
+                                        <option value="DXB">Дубай (DXB)</option>
+                                        <option value="IST">Стамбул (IST)</option>
+                                        <option value="FRA">Франкфурт (FRA)</option>
+                                        <option value="LHR">Лондон (LHR)</option>
+                                        <option value="DEL">Дели (DEL)</option>
+                                        <option value="BKK">Бангкок (BKK)</option>
+                                        <option value="PEK">Пекин (PEK)</option>
+                                        <option value="SVO">Москва (SVO)</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="date-fields">
+                                <div class="form-group">
+                                    <label for="departure-date">Дата вылета:</label>
+                                    <input type="date" id="departure-date" name="departure-date" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="return-date">Дата возврата (опционально):</label>
+                                    <input type="date" id="return-date" name="return-date">
+                                </div>
+                            </div>
+                            <div class="passenger-fields">
+                                <div class="form-group">
+                                    <label for="passengers">Количество пассажиров:</label>
+                                    <select id="passengers" name="passengers">
+                                        <option value="1">1 пассажир</option>
+                                        <option value="2">2 пассажира</option>
+                                        <option value="3">3 пассажира</option>
+                                        <option value="4">4 пассажира</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="ticket-class">Класс обслуживания:</label>
+                                    <select id="ticket-class" name="ticket-class">
+                                        <option value="economy">Эконом (-20%)</option>
+                                        <option value="business">Бизнес (-15%)</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <button type="submit" class="search-btn">
+                                <i class="fas fa-search"></i>
+                                Найти билеты
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Виджет контактной информации -->
+                <div class="widget-card">
+                    <div class="widget-header">
+                        <h3>Как заказать льготные билеты</h3>
+                        <i class="fas fa-phone widget-icon"></i>
+                    </div>
+                    <div class="widget-content">
+                        <p>Для бронирования льготных билетов свяжитесь с нашим колл-центром:</p>
+                        <div class="contact-list">
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <div class="contact-info">
+                                    <span class="contact-label">Телефон:</span>
+                                    <span class="contact-value">+7 (727) 258-88-88</span>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <div class="contact-info">
+                                    <span class="contact-label">Email:</span>
+                                    <span class="contact-value">discount@airastana.com</span>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-clock"></i>
+                                <div class="contact-info">
+                                    <span class="contact-label">Время работы:</span>
+                                    <span class="contact-value">24/7</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="important-note">
+                            <i class="fas fa-exclamation-triangle"></i>
+                            <p><strong>Важно:</strong> При бронировании обязательно сообщите, что вы являетесь бывшим сотрудником, и укажите ваш бывший табельный номер.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Модальное окно для подачи резюме -->
+    <div id="job-modal" class="modal">
+        <div class="modal-content job-modal-content">
+            <div class="modal-header">
+                <h2 id="job-modal-title">Подача резюме</h2>
+                <button class="modal-close" id="close-job-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="job-info">
+                    <div class="job-position">
+                        <h3 id="job-position-title">Название вакансии</h3>
+                        <div class="job-meta">
+                            <span class="job-type" id="job-type">Тип занятости</span>
+                            <span class="job-location" id="job-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Местоположение
+                            </span>
+                        </div>
+                    </div>
+                    <div class="job-description">
+                        <h4>Описание вакансии</h4>
+                        <p id="job-description-text">Описание обязанностей...</p>
+                    </div>
+                </div>
+                
+                <form id="job-application-form" class="job-application-form">
+                    <div class="form-section">
+                        <h4>Личные данные</h4>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="applicant-name">ФИО *</label>
+                                <input type="text" id="applicant-name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="applicant-email">Email *</label>
+                                <input type="email" id="applicant-email" name="email" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="applicant-phone">Телефон *</label>
+                                <input type="tel" id="applicant-phone" name="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="applicant-experience">Опыт работы (лет)</label>
+                                <select id="applicant-experience" name="experience">
+                                    <option value="">Выберите опыт</option>
+                                    <option value="0-1">0-1 год</option>
+                                    <option value="1-3">1-3 года</option>
+                                    <option value="3-5">3-5 лет</option>
+                                    <option value="5-10">5-10 лет</option>
+                                    <option value="10+">Более 10 лет</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h4>Резюме</h4>
+                        <div class="form-group">
+                            <label for="resume-file">Прикрепить резюме *</label>
+                            <div class="file-upload-area" id="file-upload-area">
+                                <input type="file" id="resume-file" name="resume" accept=".pdf,.doc,.docx" required>
+                                <div class="file-upload-text">
+                                    <i class="fas fa-cloud-upload-alt"></i>
+                                    <span>Нажмите или перетащите файл сюда</span>
+                                    <small>Поддерживаемые форматы: PDF, DOC, DOCX (максимум 5 МБ)</small>
+                                </div>
+                                <div class="file-info" id="file-info" style="display: none;">
+                                    <i class="fas fa-file-alt"></i>
+                                    <span id="file-name"></span>
+                                    <button type="button" id="remove-file" class="remove-file-btn">
+                                        <i class="fas fa-times"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="cover-letter">Сопроводительное письмо</label>
+                            <textarea id="cover-letter" name="coverLetter" rows="4" placeholder="Расскажите, почему вы хотите присоединиться к команде Air Astana..."></textarea>
+                        </div>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-secondary" data-action="close">Отмена</button>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            Отправить заявку
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно для новостей -->
+    <div id="news-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modal-news-title"></h2>
+                <button class="modal-close" id="close-news-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-news-meta">
+                    <span id="modal-news-date"></span>
+                    <span id="modal-news-category"></span>
+                </div>
+                <div id="modal-news-content"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Страница "О компании" -->
+    <div id="about" class="page-content">
+        <h2>О компании Air Astana</h2>
+        <p class="page-description">Национальная авиакомпания Казахстана</p>
+        
+        <div class="about-sections">
+                <div class="about-section">
+                    <h2><i class="fas fa-history"></i> История компании</h2>
+                    <p>Air Astana была основана в мае 2001 года как совместное предприятие между правительством Республики Казахстан и компанией BAE Systems. Авиакомпания начала коммерческую деятельность 15 мая 2002 года с первого рейса из Алматы в Лондон.</p>
+                    <p>За более чем 20 лет работы компания выросла из небольшого перевозчика в ведущую авиакомпанию региона, обслуживающую более 60 направлений по всему миру.</p>
+                </div>
+                
+                <div class="about-section">
+                    <h2><i class="fas fa-plane"></i> Наш флот</h2>
+                    <div class="fleet-info">
+                        <div class="fleet-item">
+                            <div class="fleet-icon">
+                                <i class="fas fa-plane"></i>
+                            </div>
+                            <div class="fleet-details">
+                                <h3>Boeing 767-300ER & 757-200</h3>
+                                <p>Дальнемагистральные рейсы в Европу и Азию</p>
+                            </div>
+                        </div>
+                        <div class="fleet-item">
+                            <div class="fleet-icon">
+                                <i class="fas fa-plane"></i>
+                            </div>
+                            <div class="fleet-details">
+                                <h3>Airbus A320/A321neo</h3>
+                                <p>Современные самолеты для региональных маршрутов</p>
+                            </div>
+                        </div>
+                        <div class="fleet-item">
+                            <div class="fleet-icon">
+                                <i class="fas fa-helicopter"></i>
+                            </div>
+                            <div class="fleet-details">
+                                <h3>Embraer E190-E2</h3>
+                                <p>Комфортабельные региональные самолеты</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-section">
+                    <h2><i class="fas fa-award"></i> Достижения</h2>
+                    <div class="achievements-grid">
+                        <div class="achievement-card">
+                            <div class="achievement-icon">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <h3>4-звездная авиакомпания</h3>
+                            <p>Рейтинг Skytrax с 2012 года</p>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="achievement-icon">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <h3>Лучшая авиакомпания региона</h3>
+                            <p>Премия Skytrax 2019-2023</p>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="achievement-icon">
+                                <i class="fas fa-medal"></i>
+                            </div>
+                            <h3>Лучший персонал</h3>
+                            <p>Награда за качество обслуживания</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-section">
+                    <h2><i class="fas fa-globe"></i> География полетов</h2>
+                    <div class="routes-info">
+                        <div class="route-stat">
+                            <div class="stat-number">60+</div>
+                            <div class="stat-label">Направлений</div>
+                        </div>
+                        <div class="route-stat">
+                            <div class="stat-number">20+</div>
+                            <div class="stat-label">Стран</div>
+                        </div>
+                        <div class="route-stat">
+                            <div class="stat-number">4</div>
+                            <div class="stat-label">Континента</div>
+                        </div>
+                        <div class="route-stat">
+                            <div class="stat-number">5М+</div>
+                            <div class="stat-label">Пассажиров в год</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-section">
+                    <h2><i class="fas fa-users"></i> Наша команда</h2>
+                    <p>В Air Astana работает более 8,000 высококвалифицированных специалистов из разных стран мира. Наша команда включает опытных пилотов, бортпроводников, инженеров, диспетчеров и специалистов наземных служб.</p>
+                    <p>Мы инвестируем в непрерывное обучение и развитие наших сотрудников, обеспечивая высочайшие стандарты безопасности и качества обслуживания.</p>
+                </div>
+                
+                <div class="about-section">
+                    <h2><i class="fas fa-leaf"></i> Экологическая ответственность</h2>
+                    <p>Air Astana привержена принципам устойчивого развития и снижения воздействия на окружающую среду. Мы активно модернизируем наш флот, внедряем новые технологии для экономии топлива и участвуем в международных программах по компенсации углеродных выбросов.</p>
+                </div>
+        </div>
+    </div>
+
+    <!-- СИСТЕМА БРОНИРОВАНИЯ -->
+    
+    <!-- 2. Модальное окно бронирования OpenSpace -->
+    <div class="modal" id="openspace-booking-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Бронирование OpenSpace</h3>
+                <button class="close-modal" data-action="close-openspace-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <!-- Информация об офисе -->
+                <div id="office-info" class="office-info">
+                    <h4>Выберите офис</h4>
+                    <div class="office-selection">
+                        <div class="office-card" data-action="select-office" data-office-id="almaty-a">
+                            <div class="office-header">
+                                <h5>Алматы - Офис A</h5>
+                                <span class="office-address">пр. Аль-Фараби, 17</span>
+                            </div>
+                            <div class="office-stats">
+                                <span class="available-seats">87 свободных мест</span>
+                                <span class="total-seats">из 120</span>
+                            </div>
+                        </div>
+                        
+                        <div class="office-card" data-action="select-office" data-office-id="almaty-b">
+                            <div class="office-header">
+                                <h5>Алматы - Офис B</h5>
+                                <span class="office-address">ул. Абая, 150</span>
+                            </div>
+                            <div class="office-stats">
+                                <span class="available-seats">45 свободных мест</span>
+                                <span class="total-seats">из 80</span>
+                            </div>
+                        </div>
+                        
+                        <div class="office-card" data-action="select-office" data-office-id="astana-main">
+                            <div class="office-header">
+                                <h5>Нур-Султан - Главный</h5>
+                                <span class="office-address">пр. Мангилик Ел, 55</span>
+                            </div>
+                            <div class="office-stats">
+                                <span class="available-seats">156 свободных мест</span>
+                                <span class="total-seats">из 200</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Схема офиса (скрыта по умолчанию) -->
+                <div id="office-layout-section" class="office-layout-section" style="display: none;">
+                    <div class="layout-header">
+                        <button class="back-btn" data-action="back-to-office">
+                            <i class="fas fa-arrow-left"></i> Назад к выбору офиса
+                        </button>
+                        <h4 id="selected-office-title">Схема офиса</h4>
+                    </div>
+                    
+                    <div class="seat-legend">
+                        <div class="legend-item">
+                            <div class="legend-seat available"></div>
+                            <span>Свободно</span>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-seat occupied"></div>
+                            <span>Занято</span>
+                        </div>
+                    </div>
+                    
+                    <div id="office-layout" class="office-layout">
+                        <!-- Схема будет сгенерирована динамически -->
+                    </div>
+                    
+                    <div id="selected-seat-info" class="selected-info" style="display: none;">
+                        <span>Выбрано место: <strong id="selected-seat-number"></strong></span>
+                    </div>
+                    
+                    <div class="modal-buttons">
+                        <button class="btn-secondary" data-action="close-openspace-modal">Отмена</button>
+                        <button id="book-seat-btn" class="btn-primary" data-action="book-seat" disabled>Забронировать место</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 3. Модальное окно бронирования Conference Room -->
+    <div class="modal" id="conference-booking-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Бронирование переговорной</h3>
+                <button class="close-modal" data-action="close-conference-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <!-- Информация о переговорной -->
+                <div id="room-info" class="room-info">
+                    <h4>Выберите переговорную</h4>
+                    <div class="room-selection">
+                        <div class="room-card" data-action="select-room" data-room-id="almaty-room">
+                            <div class="room-header">
+                                <h5>Переговорная "Алматы"</h5>
+                                <span class="room-location">Этаж 15, комната 1501</span>
+                            </div>
+                            <div class="room-features">
+                                <span class="room-capacity"><i class="fas fa-users"></i> 8 мест</span>
+                                <span class="room-equipment">Большой экран, Видеосвязь</span>
+                            </div>
+                        </div>
+                        
+                        <div class="room-card" data-action="select-room" data-room-id="astana-room">
+                            <div class="room-header">
+                                <h5>Переговорная "Астана"</h5>
+                                <span class="room-location">Этаж 16, комната 1610</span>
+                            </div>
+                            <div class="room-features">
+                                <span class="room-capacity"><i class="fas fa-users"></i> 12 мест</span>
+                                <span class="room-equipment">Видеоконференции, Интерактивная доска</span>
+                            </div>
+                        </div>
+                        
+                        <div class="room-card" data-action="select-room" data-room-id="casual-room">
+                            <div class="room-header">
+                                <h5>Переговорная "Casual"</h5>
+                                <span class="room-location">Этаж 14, комната 1425</span>
+                            </div>
+                            <div class="room-features">
+                                <span class="room-capacity"><i class="fas fa-users"></i> 4 места</span>
+                                <span class="room-equipment">Кофе-машина, Wi-Fi</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Выбор времени (скрыт по умолчанию) -->
+                <div id="time-booking-section" class="time-booking-section" style="display: none;">
+                    <div class="booking-header">
+                        <button class="back-btn" data-action="back-to-room">
+                            <i class="fas fa-arrow-left"></i> Назад к выбору комнаты
+                        </button>
+                        <h4 id="selected-room-title">Выберите время</h4>
+                    </div>
+                    
+                    <div class="date-selector">
+                        <button id="prev-date" class="date-nav-btn" data-action="change-date" data-direction="-1">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <span id="selected-date" class="selected-date"></span>
+                        <button id="next-date" class="date-nav-btn" data-action="change-date" data-direction="1">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                    
+                    <div id="time-slots-grid" class="time-slots-grid">
+                        <!-- Временные слоты будут сгенерированы динамически -->
+                    </div>
+                    
+                    <div id="selected-time-info" class="selected-info" style="display: none;">
+                        <span>Выбрано время: <strong id="selected-time-slot"></strong></span>
+                    </div>
+                    
+                    <div class="modal-buttons">
+                        <button class="btn-secondary" data-action="close-conference-modal">Отмена</button>
+                        <button id="book-room-btn" class="btn-primary" data-action="book-room" disabled>Забронировать время</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- AI Assistant Modal -->
+    <div class="ai-modal" id="ai-modal">
+        <div class="ai-modal-content">
+            <div class="ai-modal-header">
+                <div class="ai-header-info">
+                    <div class="ai-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="ai-title">
+                        <h3>Ассистент</h3>
+                        <p>Air Astana Helper</p>
+                    </div>
+                </div>
+                <button class="ai-modal-close" id="close-ai-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="ai-chat-container">
+                <div class="ai-messages" id="ai-messages">
+                    <div class="ai-message assistant">
+                        <div class="ai-message-avatar">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="ai-message-content">
+                            <div class="ai-message-text">
+                                Привет! Я ассистент Air Astana. Как могу помочь вам сегодня?
+                            </div>
+                            <div class="ai-message-time" id="initial-time"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="ai-typing" id="ai-typing" style="display: none;">
+                    <div class="ai-message-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="ai-typing-content">
+                        <div class="ai-typing-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <div class="ai-typing-text">печатает...</div>
+                    </div>
+                </div>
+            </div>
+            <div class="ai-input-container">
+                <input type="text" id="ai-input" placeholder="Задайте ваш вопрос..." />
+                <button id="ai-send-btn" class="ai-send-btn">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Контейнер для уведомлений -->
+    <div id="notifications-container" class="notifications-container"></div>
+    
+    
+    <!-- Модальное окно для новостей -->
+    <div id="newsModal" class="news-modal">
+        <div class="news-modal-overlay" data-action="close"></div>
+        <div class="news-modal-content">
+            <div class="news-modal-header">
+                <h2 id="newsModalTitle" class="news-modal-title"></h2>
+                <button class="news-modal-close" data-action="close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="news-modal-body">
+                <img id="newsModalImage" class="news-modal-image" src="" alt="" style="display: none;">
+                <div class="news-modal-meta">
+                    <span id="newsModalCategory" class="news-modal-category"></span>
+                    <span id="newsModalDate" class="news-modal-date"></span>
+                </div>
+                <div id="newsModalContent" class="news-modal-text"></div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="scripts/main.js"></script>
+    
+</body>
+</html>

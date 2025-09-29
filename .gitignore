@@ -1,0 +1,54 @@
+# Временные файлы и кэш
+*.tmp
+*.cache
+*.log
+.DS_Store
+Thumbs.db
+
+# Редакторы и IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Системные файлы
+desktop.ini
+.directory
+
+# Файлы резервных копий
+*.bak
+*.backup
+*.old
+
+# Локальные настройки разработчика
+.env.local
+.env.development
+.env.production
+
+# Папки с временными файлами
+temp/
+tmp/
+logs/
+
+# Файлы сборки (если будут добавлены)
+dist/
+build/
+node_modules/
+coverage/
+
+# Файлы операционной системы
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# Тестовые HTML файлы (временные)
+test-*.html
+debug-*.html
+*-test.html
+*-debug.html
+
+# Локальные копии документов
+*_local.*
+*_copy.*
